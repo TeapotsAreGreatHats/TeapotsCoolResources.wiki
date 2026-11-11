@@ -2,7 +2,7 @@
 This is a page of different resources, how I use them, and some thoughts I have when it comes to learning and doing art.
 
 
-
+# References
 [PoseMyArt](https://posemy.art/app/?lang=en)
 
 
@@ -15,7 +15,7 @@ This is a page of different resources, how I use them, and some thoughts I have 
 [Help Me Draw](https://help-me-draw.tumblr.com/)
 
 
-
+# Youtubers
 [Pikat](https://www.youtube.com/@pikat)
 
 
@@ -25,7 +25,7 @@ This is a page of different resources, how I use them, and some thoughts I have 
 [Animate with Dermot](https://www.youtube.com/@animatewithdermot)
 
 
-
+# Software
 [Tahoma2D](https://tahoma2d.org/)
 
 
