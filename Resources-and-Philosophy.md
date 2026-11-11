@@ -1,5 +1,5 @@
 # Overview
-This is a page of different resources, how I use them, and some thoughts I have when it comes to learning and doing art.
+This is a page of different resources, how I use them, and some thoughts I have when it comes to learning and doing art. This will be updated as I find or rediscover things to add. 
 
 
 # References
@@ -11,6 +11,8 @@ I usually make a rough sketch first, and if I'm having trouble I go to this site
 
 I especially recommend not tracing if you have a highly stylized character with exaggerated proportions! It _will_ look weird! Getting the idea and energy of the pose is the goal here, not exact mimicry. 
 
+I also highly recommend trying this if you hate the CSP 3D models, because I HATEEEEE USING THOSE SM but I like this site.
+
 This site will not work if WebGL is disabled in your browser! Pretty uncommon issue, but there's your explanation if you _have_ been having issues with sites that render 3D models :p this issue applies to _anything_ going forward that uses 3D models in a web browser.
 
 ### [SketchFab](https://sketchfab.com/)
@@ -21,12 +23,20 @@ Also note that some models may be AI generated! They're not common, but they exi
 ### [Pexels](https://www.pexels.com/)
 A photo site, kind of somewhere between a stock photo site and Pinterest? Except it isn't as social media-y and distracting as Pinterest, and it doesn't have a noticeable concentration of AI generated images(I'm sure there's some, as it's _everywhere_, but I haven't noticed any ^u^)
 
-### [Help Me Draw](https://help-me-draw.tumblr.com/)
+Nice for finding images of places, interesting compositions, and colors. Photos are usually posted by the photographers that took them. 
 
+### [Help Me Draw](https://help-me-draw.tumblr.com/)
+MASSIVE page full of all sorts of resources!! Anything from anatomy, to animation, to backgrounds!
+
+This is a pretty recent find, so I actually don't have anything on how I use it.
 
 # Youtubers
+Different Youtubers I like.
 ### [Pikat](https://www.youtube.com/@pikat)
+Lots of videos on how she thinks about drawing and studies she's done. Honestly my FAVORITE art Youtuber, she just makes things click for me you know? A lot of her videos focus on illustration, construction, and composition. 
 
+### [Toniko Pantoja](https://www.youtube.com/@TonikoPantoja)
+Industry animator who has a ton of advice on most facets of animation. Workflow, storyboarding, scope, etc. He also covers stuff regarding conversations in the broader animation community sometimes, such as wage and work expectation; but I have not watched those quite as much. 
 
 ### [BaM Animation](https://www.youtube.com/@BaMAnimation)
 
