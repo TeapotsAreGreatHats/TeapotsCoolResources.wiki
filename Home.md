@@ -1,1 +1,1 @@
-Welcome to the TeapotsCoolResources wiki!
+Landing page, only thing here really is the [Resources and Philosophy page](https://github.com/TeapotsAreGreatHats/TeapotsCoolResources/wiki/Resources-and-Philosophy), but who knows, maybe I'll add more later ^^ 
