@@ -2,6 +2,43 @@
 This is a page of different resources, how I use them, and some thoughts I have when it comes to learning and doing art. This will be updated as I find or rediscover things to add. 
 
 
+# Philosophy
+
+How do I think about drawing? Well. I think a lot, all the time, maybe a little too much even. So there's a lot of thoughts I have on it, and I'll try to condense them.
+
+### Why do I even draw?
+For me, it's because I enjoy it. I enjoy seeing the silly little shapes on the paper made into characters, and I enjoy being able to find something to improve or make "perfect" for me. And I enjoy making art for others, or making art that makes people chuckle or feel intrigued. This is how I've felt since forever and I don't see there being a point in the future where this becomes false.
+
+### What's the purpose?
+The purpose of art is whatever you make it. There is no superior purpose, no purpose that makes you a fundamentally better intended artist. Now that sounds vague and floaty, but it's not.
+
+When I make my art, its purpose is to be appealing. To who? ME!!!! It appeals to me!!! If it appeals to other people that also makes me really happy but there's no one else that the art needs to appeal more to than me! If I'm happy with it, I want to draw more, if not? Well there's a issue to fix and I find fixing issues also pretty fun! 
+
+The other purpose of my art is to express my little characters and stories in my head! To make them feel _alive_! And there's probably a ton of other little purposes but those are the main ones!
+
+Ask yourself what is it that compels _you_?
+
+### What makes good art?
+Hard to categorize, honestly, a lot of it depends on taste and intent.
+
+Like, the Mona Lisa? An amazing illustration! But _horrible_ for animation. A highly stylized cartoon character? Amazing for expression, and animation if that's your intent- horrible if you're trying to capture someone's likeness for historical reference.
+
+I personally wouldn't worry about your art being "good", I would just say try to make your art the best for what you want it for. Find a way that makes it enjoyable for you to draw, and do what you want it to do. It might take time, and research, and ten thousand hours, but that's just fine- and it won't even feel that long honestly.
+### IMPORTANT TIPS! DO N O T SKIP!!!!!!!!
+Your best friends when it comes to art is _discernment_, _observation_, and _identification_.
+
+Discernment is to not just blindly follow what you are told! Don't even do this with _me_ and my little tips and advice here! 
+You WILL find crappy, useless advice! You will find advice that hinders you! You need to figure out how to _not_ let that bad advice pull you down. Or discernment to understand that you do not know _how_ to use some advice yet!
+
+How do you discern? I suggest chewing on the advice, use it a little for some sketches, and see if it _really_ helps. Then decide if it's bad advice, or just something you don't understand yet, or even both! You don't need to take it if you don't understand completely yet, you can set it aside and come back at a later point to re-examine it. 
+
+Observation is to see, smell, hear, feel. What do you sense? What did this artist you like do in their own work? What catches your eye? Your heart? Your thoughts?
+
+Identification is putting it together. "That artists piece made me feel melancholy because of how they used grain and photo effects alongside composition and color." "A hand is like a claw, but softer. It scrunches with emotion like a face." "Small details like nails can sell the gesture of an illustration." 
+
+My other tip is... if sketching traditionally- GRAB A CHEAP SKETCHBOOK, A CHEAP PEN, AND JUST DOOODLE!!! YOU CANNOT ERASE!! YOU WILL BE FREER THAN BEFORE IF YOU DO THIS! YOU DON'T NEED 1000 PERFECT CONSTRUCTION LINES LET GO OF WHAT HOLDS YOU BACK!!!!
+
+
 # References
 Different visual reference sites I like and how I use them.
 ### [PoseMyArt](https://posemy.art/app/?lang=en)
@@ -58,8 +95,10 @@ It can also be a bit buggy, especially on windows from what my friend who used i
 A simpler 2D animation software, I like using it for simple animations. It's fun to doodle animations in it.
 
 ### [Krita](https://krita.org/en/)
-I've used a TON of art software over the years- partially because I just enjoy how the different engines and such feel- but out of them all Krita has probably got to be the best. Like if you were given a choice to use only one art software for the rest of your life you should choose Krita.
+I've used a TON of both free and paid art software over the years- partially because I just enjoy how the different engines and such feel- but out of them all Krita has probably got to be the best. Like if you were given a choice to use only one art software for the rest of your life you should choose Krita.
 
 Painting? It's great for that! Cartoon styled art? Yeah! It's awesome! Animation? Not _made_ specifically for it, and leagues behind Tahoma2D; but still really good! It has a plethora of features, and I'm still finding new things even as someone who has been using it for 6+ years. Like literally... if you find me on Discord @ me and ask if I wanna call and I will yap about JUST the layers system for like half an hour it is sooooo coool!
 
 It did kinda suck butt prior to like, 2019 though, so if you had a bad experience with it back then I do recommend you try it again in its current form.
+
+But overall, it's the software I always end up coming back to just because of how reliable it is.
