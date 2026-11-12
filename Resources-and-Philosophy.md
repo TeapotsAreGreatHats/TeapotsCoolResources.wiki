@@ -53,7 +53,7 @@ I also highly recommend trying this if you hate the CSP 3D models, because I HAT
 This site will not work if WebGL is disabled in your browser! Pretty uncommon issue, but there's your explanation if you _have_ been having issues with sites that render 3D models :p this issue applies to _anything_ going forward that uses 3D models in a web browser.
 
 ### [SketchFab](https://sketchfab.com/)
-All sorts of 3D models! Trucks, buildings, animals, from any angle! Pretty nice as a quick all-angle reference, though I would suggest also having some photo reference of the real thing if possible. 3D modelers are another type of artists, and they make stylistic choices or mistakes you may not want in your own art. 
+All sorts of 3D models! Trucks, buildings, animals, from any angle! Pretty nice as a quick all-angle reference, though I would suggest also having some photo reference of the real thing if possible. Remember that 3D modelers are another type of artist, and they make stylistic choices or mistakes you may not want in your own art. 
 
 Also note that some models may be AI generated! They're not common, but they exist and look pretty weird. And obviously don't make the greatest references.
 
