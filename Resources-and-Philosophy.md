@@ -16,7 +16,7 @@ When I make my art, its purpose is to be appealing. To who? ME!!!! It appeals to
 
 The other purpose of my art is to express my little characters and stories in my head! To make them feel _alive_! And there's probably a ton of other little purposes but those are the main ones!
 
-Ask yourself what is it that compels _you_?
+Ask yourself what is it that compels _you_? It doesn't need to be grand.
 
 ### What makes good art?
 Hard to categorize, honestly, a lot of it depends on taste and intent.
