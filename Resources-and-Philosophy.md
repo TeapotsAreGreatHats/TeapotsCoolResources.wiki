@@ -85,9 +85,9 @@ Experienced animator who has a grudge against boxes, it's kinda awesome heheh. _
 Generally any software I recommend will at least have a release for Windows and Linux unless otherwise stated. A majority of software I would put here is free also, I will VERY EXPLICITLY state if it is not free!
 ### [Tahoma2D](https://tahoma2d.org/)
 Animation software I adooorrreee. Can be pretty overwhelming at first, though considerably better than OpenToonz which it is based on.
-I've also found it to be way more stable than OpenToonz, I also think it has additional features OTz doesn't? Either way, some of my favorite things are the FX editor and its tweening tools. 
+I've also found it to be way more stable than OpenToonz, I also think it has additional features OTz doesn't? Either way, some of my favorite things are the FX editor, its coloring tools, and its tweening tools. 
 
-It _can_ be used for puppet animation, but is very very not optimized for it.
+It _can_ be used for puppet animation, but is very very not specialized for it.
 
 It can also be a bit buggy, especially on windows from what my friend who used it said. But the dev is working pretty hard to make it better <3 and his efforts have shone spectacularly over the years. I highly recommend at least checking it out.
 
